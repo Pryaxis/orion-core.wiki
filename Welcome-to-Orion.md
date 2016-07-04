@@ -12,7 +12,7 @@ Manipulating reverse engineered code yields us results that are far from optimal
 
 Open Terraria API works by patching hooking code directly into the official server software without any reverse engineering. Using this method, all the mechanisms required for a server API to operate are injected directly into the host assembly in which parts of the system may be taken over, or _wrapped_. Wrapping enables server API functionality with the utmost minimum changes to the official software.
 
-Minimal changes means users experience a more legitimate multiplayer experience, in line with what Re-Logic originally intended.
+Minimal changes means users enjoy a more legitimate multiplayer experience, in line with what Re-Logic originally intended.
 
 ### Project Status
 
