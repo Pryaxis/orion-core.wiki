@@ -4,7 +4,7 @@ Orion is a high-level API for Terraria dedicated servers that are based on [Open
 
 ### Why the change?
 
-[TShock v4](github.com/NyxStudios/TShock) and its counterpart, [TSAPI](github.com/NyxStudios/TerrariaAPI-Server) are based the official server software available from Re-Logic, decompiled from binary and made available under an open-source license.  The amount of effort required to maintain a decompilation each update is enormous, and takes the team weeks of continuous effort replacing chunks of reverse-engineered code into TSAPI every time Re-Logic chooses to update their content.
+[TShock v4](github.com/NyxStudios/TShock) and its counterpart, [TSAPI](github.com/NyxStudios/TerrariaAPI-Server) are based on the official server software available from Re-Logic, decompiled from binary and made available under an open-source license.  The amount of effort required to maintain a decompilation each update is enormous, and takes the team weeks of continuous effort replacing chunks of reverse-engineered code into TSAPI every time Re-Logic chooses to update their content.
 
 Manipulating reverse engineered code yields us results that are far from optimal.  The reverse engineered solution we work with has many regressions that aren't easily fixed, and detract from the intended Terraria experience, while the use of OTAPI promises all the features server owners know and love without the problems that reverse engineering a binary comes with.
 
