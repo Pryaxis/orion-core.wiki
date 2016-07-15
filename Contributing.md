@@ -5,7 +5,7 @@
 ## General Rules
 
 * `if` statements must **always** be followed by a set of braces, as follows:
-```
+```c#
 if (conditional)
 {
     //code
