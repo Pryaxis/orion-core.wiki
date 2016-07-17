@@ -16,6 +16,8 @@ else
 }
 ```
 
+* Start wrapping lines at 120 chars.
+
 * Document everything that is visible outside of Orion. At the minimum, include `<summary>`, `<param>`, `<typeparam>`, and `<returns>` tags.
 
 * Try to follow the naming guidelines covered [here](https://msdn.microsoft.com/en-us/library/ms229002(v=vs.110).aspx).
