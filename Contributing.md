@@ -32,6 +32,8 @@ var anonymous = { A = 3, B = 4 };
 
 * Properties, types, delegates, methods, `static readonly` fields, and events should be PascalCase.
 
+* Private fields should be _camelCase.
+
 * Other fields, parameters, and locals should be camelCase.
 
 * Events that happen before should be named with the present tense. Examples: `NpcTeleporting`, `PlayerJoining`.
