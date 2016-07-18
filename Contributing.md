@@ -18,9 +18,7 @@ else
 
 * Start wrapping lines at 120 chars.
 
-* Document everything that is visible outside of Orion. At the minimum, include `<summary>`, `<param>`, `<typeparam>`, and `<returns>` tags.
-
-* Try to follow the naming guidelines covered [here](https://msdn.microsoft.com/en-us/library/ms229002(v=vs.110).aspx).
+* Document everything that is visible outside of Orion. At the minimum, include `<summary>`, `<param>`, `<typeparam>`, and `<returns>` tags. If the property/method can throw an exception, include `<exception>` tags.
 
 * Avoid `var` unless it is necessary or the type is completely clear. Acceptable uses:
 ```c#
@@ -29,6 +27,20 @@ var anonymous = { A = 3, B = 4 };
 ```
 
 * Use tabs with a size of 4.
+
+### Naming Conventions
+
+* Properties, types, delegates, methods, and events should be PascalCase.
+
+* Fields, parameters, and locals should be camelCase.
+
+* Events that happen before should be named with the present tense. Examples: `NpcTeleporting`, `PlayerJoining`.
+
+* Events that happen after should be named with the past tense. Examples: `NpcTeleported`, `PlayerJoined`.
+
+* Abbreviations should be lower-cased except for the first letter, if necesary. If an abbreviation is two letters long, then it should be upper-cased. Examples: `Json`, `Html`, `Xml`, `HP`.
+
+* For anything not covered above, try to follow the guidelines covered [here](https://msdn.microsoft.com/en-us/library/ms229002(v=vs.110).aspx).
 
 ## Pull Requests
 
