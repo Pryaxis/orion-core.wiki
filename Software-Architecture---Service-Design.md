@@ -29,7 +29,7 @@ For a service implementation to be recognized by the injection container it **mu
 
 In Orion, service implementations live in _singleton scope_. That is, only **one** instance of it is created and is shared with all services and modules that choose to depend on it.  Therefore, service implementations **must not contain any shared state**.
 
-Services initialize **before** Orion starts an instance of Terraria server, and are disposed **after** the Terraria serve exists.  Services must initialize everything required for Terraria to operate successfully using implementation, before a new instance of the Terraria server is started.
+Services initialize **before** Orion starts an instance of Terraria server, and are disposed **after** the Terraria server exits.  Services must initialize everything required for Terraria to operate successfully using implementation, before a new instance of the Terraria server is started.
 
 ```csharp
 public class ExampleService : ServiceBase, IExampleService
