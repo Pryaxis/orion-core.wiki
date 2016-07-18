@@ -1,6 +1,6 @@
 **Services** in Orion are stateless self-contained code modules which provide specific functionality to Orion plugins, and other services.  Services are type-specific. That is, they deal with a particular type of feature in Terraria, and provide consumers with a complete view of functionality relating to that feature without the consumer needing to know the implementation details behind the service.
 
-See [Software Architecture - Service Types] for a reference guide on all service implementation types.
+See [Software Architecture - Service Types] for a reference guide on all built-in service implementation types in Orion.
 
 ### Service Architecture Overview
 
