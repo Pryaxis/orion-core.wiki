@@ -40,7 +40,7 @@ var anonymous = { A = 3, B = 4 };
 
 * Events that happen after should be named with the past tense. Examples: `NpcTeleported`, `PlayerJoined`.
 
-* Abbreviations should be lower-cased except for the first letter, if necesary. If an abbreviation is two letters long, then it should be upper-cased. Examples: `Json`, `Html`, `Xml`, `HP`.
+* Abbreviations/acronyms should be lower-cased except for the first letter, if necesary. If an acronym is two letters long, then it should be upper-cased. Examples: `Json`, `Html`, `Xml`, `HP`.
 
 * For anything not covered above, try to follow the guidelines covered [here](https://msdn.microsoft.com/en-us/library/ms229002(v=vs.110).aspx).
 
