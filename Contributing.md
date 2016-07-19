@@ -23,6 +23,7 @@ else
 * Avoid `var` unless it is necessary or the type is completely clear. Acceptable uses:
 ```c#
 var dictionary = new ConcurrentDictionary<string, SomeLongGenericType<int>>();
+var cast = (Terraria.Player)typeof(/*...*/).GetMethod(/*...*/).Invoke(null, null);
 var anonymous = { A = 3, B = 4 };
 ```
 
