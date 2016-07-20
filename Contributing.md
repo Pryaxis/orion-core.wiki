@@ -24,14 +24,27 @@ else
 
 * Start wrapping lines at 120 chars.
 
-* Avoid `var` unless it is necessary or the type is completely clear. Acceptable uses:
+* Avoid `var` unless it is necessary or the type is completely clear:
 ```c#
+// Acceptable
 var dictionary = new ConcurrentDictionary<string, SomeLongGenericType<int>>();
 var cast = (Terraria.Player)typeof(/*...*/).GetMethod(/*...*/).Invoke(null, null);
 var anonymous = { A = 3, B = 4 };
+// Unacceptable
+var x = list.Find(y => ...).FirstOrDefault();
 ```
 
-* Using an addon of some sort, follow `.editorconfig`.
+* Use expression-bodied members when appropriate:
+```c#
+// Acceptable
+public int Length => array.Length;
+public override string ToString() => "String";
+// Unacceptable
+public int ComplicatedProperty => array.Length + array2.Length + array3.Length + Math.Max(array4.Length, array5.Length);
+public void VoidMethod() => CallVoidMethod();
+```
+
+* Follow `.editorconfig`. This can be done with an addon in VS.
 
 ### Naming Conventions
 
