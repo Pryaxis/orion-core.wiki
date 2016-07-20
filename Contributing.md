@@ -4,6 +4,8 @@
 
 ## Code Guidelines
 
+* Treat warnings as errors.
+
 ## Style Guidelines
 
 * Do **not** omit braces except for chained `using` statements. Also, follow BSD-style braces:
@@ -47,4 +49,4 @@ var anonymous = { A = 3, B = 4 };
 
 ## Pull Requests
 
-* Formatting **must** use tabs rather than spaces. Any pull requests using spaces will be rejected.
+* If your code does not follow these guidelines, then it will be **rejected**.
