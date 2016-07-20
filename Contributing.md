@@ -6,6 +6,10 @@
 
 * Treat warnings as errors.
 
+* Try to write self-documenting code. If this isn't possible, then include comments.
+
+* Document everything that is visible outside of Orion. At the minimum, include `<summary>`, `<param>`, `<typeparam>`, and `<returns>` tags. If the property/method can throw an exception, include `<exception>` tags.
+
 ## Style Guidelines
 
 * Do **not** omit braces except for chained `using` statements. Also, follow BSD-style braces:
@@ -20,8 +24,6 @@ else
 
 * Start wrapping lines at 120 chars.
 
-* Document everything that is visible outside of Orion. At the minimum, include `<summary>`, `<param>`, `<typeparam>`, and `<returns>` tags. If the property/method can throw an exception, include `<exception>` tags.
-
 * Avoid `var` unless it is necessary or the type is completely clear. Acceptable uses:
 ```c#
 var dictionary = new ConcurrentDictionary<string, SomeLongGenericType<int>>();
@@ -29,7 +31,7 @@ var cast = (Terraria.Player)typeof(/*...*/).GetMethod(/*...*/).Invoke(null, null
 var anonymous = { A = 3, B = 4 };
 ```
 
-* Use tabs with a size of 4.
+* Using an addon of some sort, follow `.editorconfig`.
 
 ### Naming Conventions
 
