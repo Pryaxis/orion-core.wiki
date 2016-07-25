@@ -8,7 +8,7 @@
 
 * Try to write self-documenting code. If this isn't possible, then include comments.
 
-* Document everything. At the minimum, include `<summary>`, and, if necessary `<param>`. `<typeparam>`, `<returns>`, and `<exception>` tags.
+* Document everything. At the minimum, include `<summary>`, and, if necessary `<param>`. `<typeparam>`, `<returns>`, and `<exception>` tags. Use `<see>` tags when appropriate, and try to be as concise as possible.
 
 ## Style Guidelines
 
