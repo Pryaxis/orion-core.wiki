@@ -70,7 +70,6 @@ public int Length => array.Length;
 public override string ToString() => "String";
 // Unacceptable
 public int ComplicatedProperty => array.Length + array2.Length + array3.Length + Math.Max(array4.Length, array5.Length);
-public void VoidMethod() => CallVoidMethod();
 ```
 
 * Install [VS-EditorConfig](https://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328) to follow the `.editorconfig` file.
