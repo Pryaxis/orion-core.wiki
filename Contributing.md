@@ -64,6 +64,6 @@ public void VoidMethod() => CallVoidMethod();
 
 ## Contributing to Orion
 
-Pull requests are an important part of contribution and are welcome.  If you wish to contribute we ask that you read and understand the contribution guide before submitting a pull request.  For consistency reasons, it is important that patches must follow the coding styles.  If the patchset contains conflicting code styles, missing documentation, or unreasonable amounts of coding-style errors your patch may be rejected.
+Pull requests are an important part of contribution and are welcome.  If you wish to contribute we ask that you read and understand the contribution guide before submitting a pull request.  For consistency reasons, it is important that patches must follow the coding styles.  If the patchset contains conflicting code styles, missing documentation, or unreasonable amounts of coding-style errors your patch may be rejected, or you may be asked to alter the patch before it is merged into the mainline.
 
 Patch rejections are not intended as discouragement, and may be because changes to the patch are better served in a new pull request, where it may be reviewed from a clean state.
