@@ -8,7 +8,7 @@
 
 * Try to write self-documenting code. If this isn't possible, then include comments.
 
-* Document everything that is visible outside of Orion. At the minimum, include `<summary>`, `<param>`, `<typeparam>`, and `<returns>` tags. If the property/method can throw an exception, include `<exception>` tags.
+* Document everything. At the minimum, include `<summary>`, and, if necessary `<param>`. `<typeparam>`, `<returns>`, and `<exception>` tags.
 
 ## Style Guidelines
 
