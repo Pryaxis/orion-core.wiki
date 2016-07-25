@@ -21,11 +21,13 @@ It is imperative that consumers of your API be able to deduce enough information
 
 ```csharp
 /// <summary>
-/// Disposes the service and its unmanaged resources, optionally disposing its managed resources.
+/// Disposes the service and its unmanaged resources, optionally 
+/// disposing its managed resources.
 /// </summary>
 /// <param name="disposing">
-/// true if called from a managed disposal, and *both* unmanaged and managed resources must be freed. false
-/// if called from a finalizer, and *only* unmanaged resources may be freed.
+/// true if called from a managed disposal, and *both* unmanaged 
+/// and managed resources must be freed. false if called from a 
+/// finalizer, and *only* unmanaged resources may be freed.
 /// </param>
 protected virtual void Dispose(bool disposing)
 {
