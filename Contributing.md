@@ -17,7 +17,7 @@ Good documentation is an art form, and arguably the most important staple of goo
 
 XMLDoc is the biggest enabler behind Visual Studio's IntelliSense feature.  It provides a quick synopsis about your APIs to other developers, and illustrates in brief terms what your code does.  Because of IntelliSense, it is very important that API documentation be well-written, and concise.  
 
-It is imperative that consumers of your API be able to deduce enough information about your code does when using Visual Studio.
+It is imperative that consumers of your API be able to deduce enough information about what your code does when using Visual Studio.
 
 ```csharp
 /// <summary>
