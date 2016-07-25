@@ -62,6 +62,8 @@ public void VoidMethod() => CallVoidMethod();
 
 * For anything not covered above, try to follow the guidelines covered [here](https://msdn.microsoft.com/en-us/library/ms229002(v=vs.110).aspx).
 
-## Pull Requests
+## Contributing to Orion
 
-* If your code does not follow these guidelines, then it will be **rejected**.
+Pull requests are an important part of contribution and are welcome.  If you wish to contribute we ask that you read and understand the contribution guide before submitting a pull request.  For consistency reasons, it is important that patches must follow the coding styles.  If the patchset contains conflicting code styles, missing documentation, or unreasonable amounts of coding-style errors your patch may be rejected.
+
+Patch rejections are not intended as discouragement, and may be because changes to the patch are better served in a new pull request, where it may be reviewed from a clean state.
