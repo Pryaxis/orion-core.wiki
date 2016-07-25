@@ -2,13 +2,42 @@
 ##### This page is incomplete, and will be expanded upon as needed.
 ##### All guidelines are subject to change on short notice. Please keep up to date on your obligations as a contributor.
 
-## Code Guidelines
+## General Guidelines
 
-* Treat warnings as errors.
+Everybody loves good code.  Following these general guidelines will help ensure that the quality of the code contributed to Orion stays consistently good over time.
 
-* Try to write self-documenting code. If this isn't possible, then include comments.
+* Where possible, treat compiler warnings as errors.  This is not enforced in the Orion solution at this stage, but care must be taken to not leave any warnings in Orion's code
+* Provide _XMLDoc_ comments on all public APIs in Orion.  Public APIs must include a `<summary>` section, and a `<param>` or `<typeparam>`
 
-* Document everything. At the minimum, include `<summary>`, and, if necessary `<param>`. `<typeparam>`, `<returns>`, and `<exception>` tags. Use `<see>` tags when appropriate, and try to be as concise as possible.
+## Documentation
+
+Good documentation is an art form, and arguably the most important staple of good software projects, and plays a key role in collaborative software development where all contributors have the opportunity to equally become familiar with the system.  In Orion, there are two forms of documentation that are governed by this contribution guide: API and Code Documentation.
+
+### API Documentation with XMLDoc
+
+XMLDoc is the biggest enabler behind Visual Studio's IntelliSense feature.  It provides a quick synopsis about your APIs to other developers, and illustrates in brief terms what your code does.  Because of IntelliSense, it is very important that API documentation be well-written, and concise.  
+
+It is imperative that consumers of your API be able to deduce enough information about your code does when using Visual Studio.
+
+```csharp
+/// <summary>
+/// Disposes the service and its unmanaged resources, optionally disposing its managed resources.
+/// </summary>
+/// <param name="disposing">
+/// true if called from a managed disposal, and *both* unmanaged and managed resources must be freed. false
+/// if called from a finalizer, and *only* unmanaged resources may be freed.
+/// </param>
+protected virtual void Dispose(bool disposing)
+{
+    ...
+}
+```
+
+### Code Documentation with Comments
+
+Code documentation are excerpts of helpful hints that take the form of code comments (`/* */`, or `//`), and do not form any part of any API or IntelliSense mechanism, they are simply there to guide the reader through what the code does.
+
+Code is for humans to read, not machines.  Where possible, contributors **must value readability in their code over everything else**, even if it results in double the build time.  Code should be self-explanatory, and well-spaced.  Overuse of ternary `if` statements, compiler trigraphs and other esoteric programming habits make the code hard to read, and are of no benefit to people.
 
 ## Style Guidelines
 
