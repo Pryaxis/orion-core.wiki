@@ -41,7 +41,8 @@ Code documentation are excerpts of helpful hints that take the form of code comm
   
     ```csharp
     /*
-     * The following is an example of poor commenting.
+     * The following is an example of poor commenting.  It simply outlines what the code does,
+     * rather than why it does it.
      */
     void Method()
     {
