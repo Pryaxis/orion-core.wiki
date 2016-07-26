@@ -21,13 +21,11 @@ It is imperative that consumers of your API be able to deduce enough information
 
 ```csharp
 /// <summary>
-/// Disposes the service and its unmanaged resources, optionally 
-/// disposing its managed resources.
+/// Disposes the service and its unmanaged resources, optionally disposing its managed resources.
 /// </summary>
 /// <param name="disposing">
-/// true if called from a managed disposal, and *both* unmanaged 
-/// and managed resources must be freed. false if called from a 
-/// finalizer, and *only* unmanaged resources may be freed.
+/// true if called from a managed disposal, and *both* unmanaged and managed resources must be freed. false
+/// if called from a finalizer, and *only* unmanaged resources may be freed.
 /// </param>
 protected virtual void Dispose(bool disposing)
 {
@@ -39,9 +37,25 @@ protected virtual void Dispose(bool disposing)
 
 Code documentation are excerpts of helpful hints that take the form of code comments (`/* */`, or `//`), and do not form any part of any API or IntelliSense mechanism, they are simply there to guide the reader through what the code does.
 
-Code is for humans to read, not machines.  Where possible, contributors **must value readability in their code over everything else**, even if it results in double the build time.  Code should be self-explanatory, and well-spaced.  Overuse of ternary `if` statements, compiler trigraphs and other esoteric programming habits make the code hard to read, and are of no benefit to people.
+1. Don't comment **what** you are doing, comment **why** the code is written in such a manner.
+  
+    ```csharp
+    /*
+     * The following is an example of poor commenting.
+     */
+    void Method()
+    {
+         // Get NPC by index
+         NPC npc = Terraria.Main.npc[index];
+
+         // kill NPC
+         npc.Kill();
+    }
+    ```
 
 ## Style Guidelines
+
+Code is for humans to read, not machines.  Where possible, contributors **must value readability in their code over everything else**, even if it results in double the build time.  Code should be self-explanatory, and well-spaced.  Overuse of ternary `if` statements, compiler trigraphs and other esoteric programming habits make the code hard to read, and are of no benefit to people.
 
 * Do **not** omit braces except for chained `using` statements. Also, follow BSD-style braces:
 ```c#
@@ -72,6 +86,7 @@ public int Length => array.Length;
 public override string ToString() => "String";
 // Unacceptable
 public int ComplicatedProperty => array.Length + array2.Length + array3.Length + Math.Max(array4.Length, array5.Length);
+public void VoidMethod() => CallVoidMethod();
 ```
 
 * Install [VS-EditorConfig](https://visualstudiogallery.msdn.microsoft.com/c8bccfe2-650c-4b42-bc5c-845e21f96328) to follow the `.editorconfig` file.
