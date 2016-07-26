@@ -1,3 +1,3 @@
 * [[Getting Started|home]]
 * Orion Software Architecture
-  * [[Service Design|Service Design.md]]
+  * [[Service Design|Service-Design]]
