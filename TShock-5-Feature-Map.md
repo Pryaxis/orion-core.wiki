@@ -2,5 +2,5 @@ The goal of this page is to create a feature map between TShock 4 and TShock 5 a
 
 |TShock 4 Feature|In Orion?|In TShock 5?|Status / Comment|
 |---|---|---|---|
-|Rest API|✔︎||Not complete. See https://github.com/NyxStudios/Orion/issues/6.|
+|Rest API|✔︎||Not complete. See https://github.com/NyxStudios/Orion/issues/6. Operating under the assumption that the implementation in TShock will be removed for TShock 5 once this is done.|
 |TShock logging messages|✔︎||Not started. Presumably logging will be handled by an Orion service and TShock will deliver its messages to that service. See https://github.com/NyxStudios/Orion/issues/19. Almost all log related config options should be removed from TShock, except maybe a binary "send logs to Orion log service" option.|
