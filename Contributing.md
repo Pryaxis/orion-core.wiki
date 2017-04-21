@@ -58,7 +58,9 @@ Code documentation are excerpts of helpful hints that take the form of code comm
 
 Code is for humans to read, not machines.  Where possible, contributors **must value readability in their code over everything else**, even if it results in double the build time.  Code should be self-explanatory, and well-spaced.  Overuse of ternary `if` statements, compiler trigraphs and other esoteric programming habits make the code hard to read, and are of no benefit to people.
 
-* Do **not** omit braces except for chained `using` statements. Also, follow BSD-style braces:
+* Do **not** omit braces for any reason except for chained `using` statements. Single-line constructs should use explicit bracing. The only exception is chained `using` statements.
+
+* Follow BSD-style braces:
 ```c#
 if (...)
 {
