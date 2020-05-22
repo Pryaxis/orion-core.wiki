@@ -29,7 +29,27 @@ public class TestEvent : Event {
 The `Event` attribute specifies the event's name and logging level, which are used for logging purposes. It is not strictly required, but is useful for debugging.
 
 ## Defining Event Handlers
-TODO(kevzhao2): finish this section.
+An event handler is defined as follows:
+```csharp
+[EventHandler(EventPriority.Monitor, Name = "test")]
+private void TestEventHandler(TestEvent evt) {
+    // ...
+}
+```
+
+The `EventHandler` attribute specifies the event handler's priority and name, which is used for logging purposes. It is not strictly required, but is useful for specifying when the event handler should be run and for debugging.
+
+The handler must be registered on an `OrionKernel` object as follows:
+```csharp
+Kernel.RegisterHandler(TestEventHandler, Log);
+```
+
+It must then be deregistered when the registering object (such as a service or plugin) is disposed, as follows:
+```csharp
+Kernel.UnregisterHandler(TestEventHandler, Log);
+```
+
+This process can be expedited for objects with a lot of event handlers using the `RegisterHandlers` and `UnregisterHandlers` methods.
 
 ## Raising an Event
 TODO(kevzhao2): finish this section.
