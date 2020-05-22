@@ -8,6 +8,8 @@ By serving as an abstraction on top of Terraria, Orion aims to shield developers
 
 Additionally, this allows plugins to provide different implementations for the interfaces, which allows much greater control and flexibility than was previously offered. For example, an InfiniteChests-esque plugin could provide its own `IChest` implementations which use a database-backed storage solution.
 
+Orion is also a lot more testable than any previous API before due to following correct software practices.
+
 ## Project Status
 
 Project Orion is not ready for public development or use as of yet.
