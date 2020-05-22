@@ -18,4 +18,18 @@ Other priorities may also be used by casting integers to `EventPriority`, but th
 Some events implement the [`ICancelable`](https://github.com/Pryaxis/Orion/blob/v2/src/Orion/Events/ICancelable.cs) interface. These events can be canceled using the `Cancel` extension method. A cancellation reason should be given if possible, as this allows consumers to determine why the event was canceled.
 
 ## Defining an Event
-TODO(kevzhao2): finish this section
+An event can be defined as follows:
+```csharp
+[Event("test", LoggingLevel = LogEventLevel.Error)]
+public class TestEvent : Event {
+    // ...
+}
+```
+
+The `Event` attribute specifies the event's name and logging level, which are used for logging purposes. It is not strictly required, but is useful for debugging.
+
+## Defining Event Handlers
+TODO(kevzhao2): finish this section.
+
+## Raising an Event
+TODO(kevzhao2): finish this section.
