@@ -3,5 +3,5 @@
 * [[Orion Architecture]]
   * [[Services]]
     * [[Service Reference]]
-  * [[Events]
+  * [[Events]]
     * [[Event Reference]]
