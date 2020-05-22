@@ -14,4 +14,4 @@ Project Orion is not ready for public development or use as of yet.
 
 ### Developers
 
-To get started with Orion, please read and be familiar with the [Orion Architecture](#). If you wish to contribute to the project, please read the [Contributing Guide](https://github.com/NyxStudios/Orion/wiki/Contributing).
+To get started with Orion, please read and be familiar with the [[Orion Architecture]]. If you wish to contribute to the project, please read the [Contributing Guide](https://github.com/NyxStudios/Orion/wiki/Contributing).
