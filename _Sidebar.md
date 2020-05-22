@@ -1,4 +1,4 @@
 * [[Getting Started|Home]]
 * [[Contributing|Contributing]]
-* Orion Software Architecture
+* [[Orion Architecture|Orion-Architecture]]
   * [[Service Design|Service-Design]]
