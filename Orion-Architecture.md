@@ -1,2 +1,3 @@
 ## Table of Contents
-[[Service Design]]
+* [[Services]]
+  * [[Service Reference]]
