@@ -1,4 +1,4 @@
-**Events** in Orion act as the form of communication between Orion and its plugins. They provide essentially the same functionality that hooks provided in [TerrariaAPI-Server](https://github.com/Pryaxis/TerrariaAPI-Server).
+**Events** in Orion act as the form of communication between Orion and its plugins. They provide essentially the same functionality that hooks provided in [TerrariaAPI-Server](https://github.com/Pryaxis/TerrariaAPI-Server). They allow, for example, plugins to register a handler which is run every time a player joins or leaves the server, and are crucial for plugins to do "useful" logic.
 
 ## Event Overview
 
