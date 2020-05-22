@@ -1,0 +1,21 @@
+**Events** in Orion act as the form of communication between Orion and its plugins. They provide essentially the same functionality that hooks provided in [TerrariaAPI-Server](https://github.com/Pryaxis/TerrariaAPI-Server).
+
+## Event Overview
+
+Events can have multiple _event handlers_ attached to them, each with different priorities. When an event is raised in `OrionKernel`, all of the event handlers will be called in the following order:
+1. `Lowest` (internal priority 0)
+2. `Low` (internal priority 1)
+3. `Normal` (internal priority 2)
+4. `High` (internal priority 3)
+5. `Highest` (internal priority 4)
+6. `Monitor` (internal priority 1000000)
+
+Event handlers with the `Monitor` priority should not modify the event, as this allows these event handlers to read authoritative data on what the event is.
+
+Other priorities may also be used by casting integers to `EventPriority`, but this should be avoided if necessary.
+
+### Canceling events
+Some events implement the [`ICancelable`](https://github.com/Pryaxis/Orion/blob/v2/src/Orion/Events/ICancelable.cs) interface. These events can be canceled using the `Cancel` extension method. A cancellation reason should be given if possible, as this allows consumers to determine why the event was canceled.
+
+## Defining an Event
+TODO(kevzhao2): finish this section
