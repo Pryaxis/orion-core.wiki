@@ -1,1 +1,1 @@
-This is a reference for all the events defined in Orion.
+This is a reference for all of the events defined in Orion.
