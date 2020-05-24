@@ -7,8 +7,8 @@ All packets are structs which implement the `IPacket` interface:
 public interface IPacket {
     PacketId Id { get; }
 
-    void Read(ReadOnlySpan<byte> span, PacketContext context);
-    void Write(ref Span<byte> span, PacketContext context);
+    int Read(Span<byte> span, PacketContext context);
+    int Write(Span<byte> span, PacketContext context);
 }
 ```
 
@@ -21,18 +21,17 @@ A packet can be defined and implemented as follows:
 public struct TestPacket : IPacket {
     PacketId IPacket.Id => ...;
 
-    public void Read(ReadOnlySpan<byte> span, PacketContext context) {
+    public int Read(Span<byte> span, PacketContext context) {
         // ...
     }
 
-    public void Write(ref Span<byte> span, PacketContext context) {
+    public int Write(Span<byte> span, PacketContext context) {
         // ...
-        span = ...;
     }
 }
 ```
 
-The `Id` property is usually implemented explicitly, as the type of the packet already provides enough information about the packet ID. Of note is that the `Write` method must advance the span by the number of bytes written.
+The `Id` property is usually implemented explicitly, as the type of the packet already provides enough information about the packet ID.
 
 Once a packet structure has been defined (along with a corresponding `PacketId`), the mappings in `PacketIdExtensions` must be modified in a suitable manner.
 
