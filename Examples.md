@@ -36,3 +36,18 @@ if (group is null) {
 
 // ...
 ```
+
+## Preventing health hacks
+
+Whenever a player sends their health information to the server, a `PlayerHealthEvent` is triggered. So to prevent players from hacking their health to invalid values, the following could be done in a plugin:
+
+```csharp
+Kernel.RegisterHandler(OnPlayerHealth, Log);
+
+[EventHandler("nocheat")]
+private void OnPlayerHealth(PlayerHealthEvent evt) {
+    if (evt.Hp > evt.MaxHp || evt.MaxHp > 500) {
+        evt.Player.Disconnect("Health hacking");
+    }
+}
+```
