@@ -41,7 +41,7 @@ public class ExamplePlugin : OrionPlugin {
 }
 ```
 
-This plugin may have the following test, using mocks:
+This plugin may have the following integration test, using mocks:
 ```csharp
 public class ExamplePluginTests {
     public void OnPlayerChat() {
