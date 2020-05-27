@@ -31,7 +31,8 @@ public class ExamplePlugin : OrionPlugin {
         _itemService.Value.SpawnItem(ItemId.Zenith, position, 1, ItemPrefix.Legendary);
         _itemService.Value.SpawnItem(ItemId.LifeCrystal, position, 15);
         _itemService.Value.SpawnItem(ItemId.LifeFruit, position, 20);
-        player.SendMessage("You have received your starter kit!", new Color3(255, 255, 0));
+        player.SendMessage(
+            "You have received your starter kit!", new Color3(255, 255, 0));
 
         evt.Cancel("handled by example-plugin");
     }
@@ -55,17 +56,23 @@ public class ExamplePluginTests {
         Kernel.Raise(new PlayerChatEvent(mockPlayer.Object, ref packet), Logger.None);
 
         mockItemService.Verify(
-            s => s.SpawnItem(ItemId.SolarFlareHelmet, new Vector2f(123f, 456f), 1, ItemPrefix.None));
+            s => s.SpawnItem(
+                ItemId.SolarFlareHelmet, new Vector2f(123f, 456f), 1, ItemPrefix.None));
         mockItemService.Verify(
-            s => s.SpawnItem(ItemId.SolarFlareBreastplate, new Vector2f(123f, 456f), 1, ItemPrefix.None));
+            s => s.SpawnItem(
+                ItemId.SolarFlareBreastplate, new Vector2f(123f, 456f), 1, ItemPrefix.None));
         mockItemService.Verify(
-            s => s.SpawnItem(ItemId.SolarFlareLeggings, new Vector2f(123f, 456f), 1, ItemPrefix.None));
+            s => s.SpawnItem(
+                ItemId.SolarFlareLeggings, new Vector2f(123f, 456f), 1, ItemPrefix.None));
         mockItemService.Verify(
-            s => s.SpawnItem(ItemId.Zenith, new Vector2f(123f, 456f), 1, ItemPrefix.Legendary));
+            s => s.SpawnItem(
+                ItemId.Zenith, new Vector2f(123f, 456f), 1, ItemPrefix.Legendary));
         mockItemService.Verify(
-            s => s.SpawnItem(ItemId.LifeCrystal, new Vector2f(123f, 456f), 15, ItemPrefix.None));
+            s => s.SpawnItem(
+                ItemId.LifeCrystal, new Vector2f(123f, 456f), 15, ItemPrefix.None));
         mockItemService.Verify(
-            s => s.SpawnItem(ItemId.LifeFruit, new Vector2f(123f, 456f), 20, ItemPrefix.None));
+            s => s.SpawnItem(
+                ItemId.LifeFruit, new Vector2f(123f, 456f), 20, ItemPrefix.None));
         mockPlayer.Verify(p => p.SendPacket(ref It.Ref<ServerChatPacket>.IsAny));
     }
 }
