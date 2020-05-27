@@ -50,11 +50,13 @@ public class ExamplePluginTests {
         var mockItemService = new Mock<IItemService>();
 
         using var plugin = new ExamplePlugin(
-            kernel, Logger.None, new Lazy<IItemService>(() => mockItemService.Object));
+            kernel, Logger.None,
+            new Lazy<IItemService>(() => mockItemService.Object));
         var packet = new ModulePacket<ChatModule>();
         packet.Module.ClientCommand = "Say";
         packet.Module.ClientText = "/starterkit";
-        Kernel.Raise(new PlayerChatEvent(mockPlayer.Object, ref packet), Logger.None);
+        Kernel.Raise(
+            new PlayerChatEvent(mockPlayer.Object, ref packet), Logger.None);
 
         mockItemService.Verify(
             s => s.SpawnItem(
