@@ -19,6 +19,7 @@ public class ExamplePlugin : OrionPlugin {
         Kernel.DeregisterHandlers(this, Log);
     }
 
+    [EventHandler(Name = "example-plugin")]
     private void OnPlayerChat(PlayerChatEvent evt) {
         if (evt.Command != "Say" || evt.Text != "/starterkit") {
             return;
