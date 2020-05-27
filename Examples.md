@@ -51,3 +51,19 @@ private void OnPlayerHealth(PlayerHealthEvent evt) {
     }
 }
 ```
+
+## Tile bans
+
+When a player places a tile, a `BlockPlaceEvent` is triggered. So to prevent certain tiles from being placed (tile bans), the following could be done in a plugin:
+
+```csharp
+Kernel.RegisterHandler(OnPlayerHealth, Log);
+
+[EventHandler(EventPriority.Highest, Name = "tileban")]
+private void OnPlayerHealth(BlockPlaceEvent evt) {
+    // If evt.Id is banned, cancel the event.
+    if (...) {
+        evt.Cancel();
+    }
+}
+```
