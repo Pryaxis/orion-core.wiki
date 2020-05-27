@@ -4,3 +4,4 @@
 * [[Events]]
   * [[Event Reference]]
 * [[Packets]]
+  * [[Packet Reference]]
