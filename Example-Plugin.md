@@ -5,7 +5,8 @@ This is the code for a plugin which gives a starter kit to any player that sends
 public class ExamplePlugin : OrionPlugin {
     private readonly Lazy<IItemService> _itemService;
 
-    public ExamplePlugin(OrionKernel kernel, Log log, Lazy<IItemService> itemService)
+    public ExamplePlugin(
+            OrionKernel kernel, Log log, Lazy<IItemService> itemService)
         : base(kernel, log) {
         _itemService = itemService;
     }
@@ -28,7 +29,7 @@ public class ExamplePlugin : OrionPlugin {
         _itemService.Value.SpawnItem(ItemId.SolarFlareHelmet, position);
         _itemService.Value.SpawnItem(ItemId.SolarFlareBreastplate, position);
         _itemService.Value.SpawnItem(ItemId.SolarFlareLeggings, position);
-        _itemService.Value.SpawnItem(ItemId.Zenith, position, 1, ItemPrefix.Legendary);
+        _itemService.Value.SpawnItem(ItemId.Zenith, position);
         _itemService.Value.SpawnItem(ItemId.LifeCrystal, position, 15);
         _itemService.Value.SpawnItem(ItemId.LifeFruit, position, 20);
         player.SendMessage(
@@ -57,16 +58,19 @@ public class ExamplePluginTests {
 
         mockItemService.Verify(
             s => s.SpawnItem(
-                ItemId.SolarFlareHelmet, new Vector2f(123f, 456f), 1, ItemPrefix.None));
+                ItemId.SolarFlareHelmet, new Vector2f(123f, 456f), 1,
+                ItemPrefix.None));
         mockItemService.Verify(
             s => s.SpawnItem(
-                ItemId.SolarFlareBreastplate, new Vector2f(123f, 456f), 1, ItemPrefix.None));
+                ItemId.SolarFlareBreastplate, new Vector2f(123f, 456f), 1,
+                ItemPrefix.None));
         mockItemService.Verify(
             s => s.SpawnItem(
-                ItemId.SolarFlareLeggings, new Vector2f(123f, 456f), 1, ItemPrefix.None));
+                ItemId.SolarFlareLeggings, new Vector2f(123f, 456f), 1,
+                ItemPrefix.None));
         mockItemService.Verify(
             s => s.SpawnItem(
-                ItemId.Zenith, new Vector2f(123f, 456f), 1, ItemPrefix.Legendary));
+                ItemId.Zenith, new Vector2f(123f, 456f), 1, ItemPrefix.None));
         mockItemService.Verify(
             s => s.SpawnItem(
                 ItemId.LifeCrystal, new Vector2f(123f, 456f), 15, ItemPrefix.None));
