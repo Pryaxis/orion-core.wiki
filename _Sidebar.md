@@ -8,3 +8,4 @@
   * [[Packets]]
     * [[Packet Reference]]
 * [[Examples]]
+  * [[Example Plugin]]
