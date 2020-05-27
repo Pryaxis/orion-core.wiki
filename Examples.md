@@ -44,7 +44,7 @@ Whenever a player sends their health information to the server, a `PlayerHealthE
 ```csharp
 Kernel.RegisterHandler(OnPlayerHealth, Log);
 
-[EventHandler("nocheat")]
+[EventHandler(EventPriority.Lowest, Name = "nocheat")]
 private void OnPlayerHealth(PlayerHealthEvent evt) {
     if (evt.Hp > evt.MaxHp || evt.MaxHp > 500) {
         evt.Player.Disconnect("Health hacking");
